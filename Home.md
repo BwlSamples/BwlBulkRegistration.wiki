@@ -1,5 +1,6 @@
 # BwlBulkRegistration
-By using Blueworks Live's REST API this application will register a list of given users for a specific Blueworks Live account.
+By using Blueworks Live's REST API this application will register a list of given users for a specific Blueworks Live account.  
+Download: https://github.com/BwlSamples/BwlBulkRegistration/releases  
 ## Content
 * `BwlBulkRegistration.java`, `BwlBulkRegistration.class`  
 Java source code and compiled version of the program
